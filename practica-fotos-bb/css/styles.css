@@ -1,0 +1,9 @@
+body {
+    background: #EEAECA;
+    background: linear-gradient(238deg, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+}
+
+#carouselExampleFade{
+    box-shadow: 0px 21px 49px 4px rgba(0,0,0,0.64);
+}
+
